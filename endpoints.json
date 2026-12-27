@@ -1,5 +1,5 @@
 {
   "server_base_url": "https://hubchatbotai.ap.vn",
-  "mqtt_host": "mqtt.hubchatbotai.ap.vn",
+  "mqtt_host": "hubchatbotai.ap.vn",
   "mqtt_port": 1883
 }
