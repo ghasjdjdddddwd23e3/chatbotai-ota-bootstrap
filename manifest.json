@@ -1,0 +1,13 @@
+{
+  "product": "xiaozhi-robot-v1",
+  "channels": {
+    "stable": {
+      "version": "1.0.0",
+      "url": "",
+      "sha256": "",
+      "min_battery": 30,
+      "force": false
+    }
+  }
+}
+
